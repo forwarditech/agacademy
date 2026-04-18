@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Forward-Farms 5.0 — Lemans Integrated Farms & Agro-Allied Ltd</title>
+<title>Forward-Farms 5.0 — JH-Jibo</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--orange:#F97316;--orange-dark:#C2410C;--orange-light:#FED7AA;--orange-pale:#FFF7ED;--green:#10B981;--red:#EF4444;--blue:#3B82F6;--yellow:#F59E0B;--purple:#8B5CF6;--gray-50:#F9FAFB;--gray-100:#F3F4F6;--gray-200:#E5E7EB;--gray-300:#D1D5DB;--gray-400:#9CA3AF;--gray-500:#6B7280;--gray-600:#4B5563;--gray-700:#374151;--gray-800:#1F2937;--sidebar-w:260px;}
@@ -252,7 +252,7 @@ tr:hover td{background:var(--gray-50);}
       <div style="font-family:'Bebas Neue',sans-serif;font-size:11px;font-weight:900;letter-spacing:3px;color:#8B0000;text-transform:uppercase;margin-bottom:6px;line-height:1.2;">Forward I-Tech Farms Management Solution</div>
       <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;font-weight:900;letter-spacing:4px;color:#CC0000;line-height:1;margin-bottom:8px;">FORWARD-FARMS</div>
       <div class="brand-icon">🐔</div>
-      <h1>LEMANS INTEGRATED FARMS<br>&amp; AGRO-ALLIED LTD</h1>
+      <h1>JH-Jibo INTEGRATED FARMS<br>&amp; AGRO-ALLIED LTD</h1>
       <p>RC No: 7249380</p>
     </div>
     <div class="fg"><label>Username</label><input type="text" id="li_user" placeholder="Enter username" autocomplete="username"></div>
@@ -440,9 +440,9 @@ tr:hover td{background:var(--gray-50);}
 // SUPER ADMIN + DATA STORE
 // ================================================================
 var SUPER_ADMIN = {
-  username:'superadmin', pass:'Lemans@2024!', fullname:'ICT Super Administrator',
+  username:'superadmin', pass:'JH-Jibo@2024!', fullname:'ICT Super Administrator',
   role:'SUPERADMIN', dept:'ICT', mustChangePw:false, enabled:true, isSuper:true,
-  phone:'08060880431', email:'ict@lemansfarms.com'
+  phone:'08060880431', email:'ict@JH-Jibofarms.com'
 };
 
 // ALL POSSIBLE PERMISSIONS
@@ -625,7 +625,7 @@ let STAFF = [
 
 // COMPANY SETTINGS
 let COMPANY = {
-  name:'LEMANS INTEGRATED FARMS & AGRO-ALLIED LTD',
+  name:'JH-Jibo',
   rc:'7249380', address:'Birshin Fulani Village, Dass Road Opposite Federal Polytechnic Bauchi, Bauchi State Nigeria',
   email:'lemusman@yahoo.ca', phone:'08060880431', logo:'',
   currency:'₦', taxRate:0, receiptFooter:'Thank you for your business! God bless you.'
@@ -638,7 +638,7 @@ let COMPANY = {
 // ================================================================
 
 // Public verification constants (no master secret here — cannot generate keys)
-var _CLIENT_ID = 'LEMANS-RC7249380-NG';
+var _CLIENT_ID = 'JH-Jibo-RC7249380-NG';
 var _PP        = 'FIT-VERIFY-2025';
 var _B32       = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 
@@ -1940,7 +1940,7 @@ function renderSettings() {
                 <span>📧 info@forwarditech.com.ng</span>
                 <span>🌐 www.forwarditech.com.ng</span>
               </div>
-              <div style="margin-top:8px;font-size:11px;opacity:.75;">All rights reserved. This software is the intellectual property of Forward I-Tech Solutions Investment Ltd. Developed for Lemans Integrated Farms & Agro-Allied Ltd.</div>
+              <div style="margin-top:8px;font-size:11px;opacity:.75;">All rights reserved. This software is the intellectual property of Forward I-Tech Solutions Investment Ltd. Developed for JH-Jibo.</div>
             </div>
           </div>
 
@@ -4237,7 +4237,7 @@ function verifyAndReset() {
 
   // Reset company to defaults
   Object.assign(COMPANY, {
-    name:'LEMANS INTEGRATED FARMS & AGRO-ALLIED LTD', rc:'7249380',
+    name:'JH-Jibo', rc:'7249380',
     address:'Birshin Fulani Village, Dass Road, Bauchi State Nigeria',
     email:'lemusman@yahoo.ca', phone:'08060880431', logo:'',
     currency:'₦', taxRate:0, receiptFooter:'Thank you for your business!'
@@ -4245,7 +4245,7 @@ function verifyAndReset() {
 
   // Reset users and SUPER_ADMIN back to defaults
   USERS.length = 0;
-  SUPER_ADMIN.pass = 'Lemans@2024!';
+  SUPER_ADMIN.pass = 'JH-Jibo@2024!';
   SUPER_ADMIN.mustChangePw = true;
   SUPER_ADMIN.dob = '';
   SUPER_ADMIN.securityQuestion = '';
@@ -4258,7 +4258,7 @@ function verifyAndReset() {
   saveUsers();
 
   closeModal();
-  alert('✅ Factory reset completed. All data cleared.\n\nThe page will now reload. Login with the default Super Admin password: Lemans@2024!');
+  alert('✅ Factory reset completed. All data cleared.\n\nThe page will now reload. Login with the default Super Admin password: JH-Jibo@2024!');
   location.reload();
 }
 
@@ -4560,8 +4560,8 @@ function changePasswordFromProfile() {
 // LICENSE ACTIVATION SYSTEM
 // ================================================================
 
-// Key format: LEMANS-{PLAN}-{6CHARS}-{CHECKSUM4}
-// Checksum = sum of char codes of LEMANS + PLAN + 6CHARS, mod 9999, zero-padded to 4 digits
+// Key format: JH-Jibo-{PLAN}-{6CHARS}-{CHECKSUM4}
+// Checksum = sum of char codes of JH-Jibo + PLAN + 6CHARS, mod 9999, zero-padded to 4 digits
 
 
 
@@ -4874,8 +4874,8 @@ var _KG_LAST_PHONE = '';
 var _KG_LAST_CLIENT = '';
 
 // Master secret — only in this private generator page
-var _KG_SECRET = 'FIT$2025@LEMANS#RC7249380!XK9zP3wQv7';
-var _KG_CLIENT = 'LEMANS-RC7249380-NG';
+var _KG_SECRET = 'FIT$2025@JH-Jibo#RC7249380!XK9zP3wQv7';
+var _KG_CLIENT = 'JH-Jibo-RC7249380-NG';
 var _KG_PP     = 'FIT-VERIFY-2025';
 var _KG_B32    = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 
@@ -5158,7 +5158,7 @@ function kgBuildGeneratorHTML() {
     + '<div id="kg-sec-gen">'
     + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">'
     + '<div><label style="display:block;font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px;">Client / Company Name</label>'
-    + '<input type="text" id="kg_client" placeholder="e.g. Lemans Farms Ltd" style="width:100%;padding:9px 12px;background:#111827;border:1.5px solid #334155;border-radius:7px;color:#f1f5f9;font-family:Nunito,sans-serif;font-size:12px;box-sizing:border-box;"></div>'
+    + '<input type="text" id="kg_client" placeholder="e.g. JH-Jibo Farms Ltd" style="width:100%;padding:9px 12px;background:#111827;border:1.5px solid #334155;border-radius:7px;color:#f1f5f9;font-family:Nunito,sans-serif;font-size:12px;box-sizing:border-box;"></div>'
     + '<div><label style="display:block;font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px;">Client Phone / WhatsApp</label>'
     + '<input type="text" id="kg_phone" placeholder="e.g. 08012345678" style="width:100%;padding:9px 12px;background:#111827;border:1.5px solid #334155;border-radius:7px;color:#f1f5f9;font-family:Nunito,sans-serif;font-size:12px;box-sizing:border-box;"></div>'
     + '</div>'
